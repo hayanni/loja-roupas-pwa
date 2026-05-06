@@ -1,0 +1,12 @@
+{
+  "name": "StylePWA - Loja de Roupas",
+  "short_name": "StylePWA",
+  "description": "Compre roupas modernas com um clique",
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#e84393",
+  "background_color": "#ffffff",
+  "orientation": "portrait",
+  "scope": "/",
+  "icons": []
+}

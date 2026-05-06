@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>👕 Lojinha da Hay Hay - Moda para todos</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#e84393">
+  <meta name="description" content="Loja de roupas moderna - Instale o app no seu celular">
+  <!-- Favicon simples (opcional, pode ser qualquer ícone) -->
+  <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👕</text></svg>">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <span class="logo-icon">👕</span>
+      <h1>Lojinha da Hay Hay</h1>
+    </div>
+    <div class="cart-icon" id="cart-icon">
+      🛒 <span id="cart-count">0</span>
+    </div>
+  </header>
+
+  <nav class="categories">
+    <button class="cat-btn active" data-cat="all">🌟 Todos</button>
+    <button class="cat-btn" data-cat="feminino">👗 Feminino</button>
+    <button class="cat-btn" data-cat="masculino">👔 Masculino</button>
+    <button class="cat-btn" data-cat="esportivo">🏃 Esportivo</button>
+    <button class="cat-btn" data-cat="acessorios">💍 Acessórios</button>
+  </nav>
+
+  <main>
+    <div class="produtos-grid" id="produtos-grid">
+      <!-- Produtos serão inseridos aqui -->
+    </div>
+  </main>
+
+  <!-- Modal do Carrinho -->
+  <div id="cart-modal" class="modal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>🛍️ Meu Carrinho</h2>
+        <span class="close-modal">&times;</span>
+      </div>
+      <div id="cart-items-list"></div>
+      <div class="cart-summary">
+        <div class="total-line">
+          <span>Total:</span>
+          <strong id="cart-total-value">R$ 0,00</strong>
+        </div>
+        <button id="finalizar-compra" class="btn-finalizar">✅ Finalizar Compra</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>✨ Instale este app na tela inicial | 🚀 Compre com praticidade</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js')
+        .then(reg => console.log('✅ Service Worker registrado', reg))
+        .catch(err => console.log('❌ Erro no SW:', err));
+    }
+  </script>
+</body>
+</html>
